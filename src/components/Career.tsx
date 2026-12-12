@@ -15,58 +15,44 @@ const Career = () => {
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Co-Founder</h4>
-                <h5>CallHQ.ai</h5>
+                <h4>Web Developer Intern</h4>
+                <h5>Upturn India Technologies</h5>
               </div>
-              <h3>NOW</h3>
+              <h3>Jun 2026–Present</h3>
             </div>
             <p>
-              Building CallHQ.ai, a voice AI platform for
-              automating customer calls, support, and conversions.
+              Building and maintaining responsive client websites with HTML, CSS,
+              JavaScript, jQuery, PHP, and Bootstrap. Deploying projects on Hostinger,
+              handling client updates, improving page-load performance, and supporting
+              API integration and CRUD operations.
             </p>
           </div>
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Adobe</h4>
-                <h5>6+ years · Noida</h5>
+                <h4>MERN Stack Training</h4>
+                <h5>Testbook Institute · Pune</h5>
               </div>
-              <h3>2017–24</h3>
+              <h3>Jan–Jun 2025</h3>
             </div>
             <p>
-              Senior Lead Software Engineer (Feb 2024 – May 2024). Lead Software
-              Engineer (Feb 2021 – Feb 2024). Software Engineer II (Dec 2017 –
-              Feb 2021): internationalization, globalization, and localization for
-              Adobe Technical Communication Suite; functional and linguistic testing
-              strategy; in-house tooling; collaboration with product and engineering
-              for high-quality localized releases.
+              Completed hands-on training in HTML, CSS, JavaScript, Bootstrap,
+              React.js, Node.js, Express.js, and MongoDB through practical
+              full-stack web development projects.
             </p>
           </div>
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Consultant</h4>
-                <h5>Genpact Headstrong </h5>
+                <h4>B.E. Information Technology</h4>
+                <h5>MET Bhujbal Knowledge City Institute</h5>
               </div>
-              <h3>2016–17</h3>
+              <h3>2022–2026</h3>
             </div>
             <p>
-              Sep 2016 – Nov 2017. Developed and maintained WCF services consumed
-              by the UI; deployment support across environments; NUnit tests and
-              coverage; bug fixes from QA and users; database work.
-            </p>
-          </div>
-          <div className="career-info-box">
-            <div className="career-info-in">
-              <div className="career-role">
-                <h4>Sf Engineer</h4>
-                <h5>Infogain</h5>
-              </div>
-              <h3>2013-16</h3>
-            </div>
-            <p>
-              Software engineering across enterprise projects, contributing to
-              design, development, and delivery of business applications.
+              Completed a Bachelor of Engineering in Information Technology,
+              with coursework and projects focused on full-stack development,
+              databases, blockchain, and software engineering.
             </p>
           </div>
         </div>

@@ -5,32 +5,84 @@ import { MdArrowBack, MdArrowForward } from "react-icons/md";
 
 const projects = [
   {
-    title: "CallHQ",
-    category: "Voice AI Calling Platform",
-    tools: "Voice AI, Calling Automation, CRM Integrations",
-    image: "/images/callhq.png",
-    link: "https://callhq.ai",
+    title: "Academic Document Verification",
+    category: "Blockchain Document Verification Platform",
+    description:
+      "An Ethereum-based platform for verifying academic documents and their authenticity.",
+    features: [
+      "Blockchain-backed academic document verification",
+      "Secure document validation workflow",
+    ],
+    tools: "React.js, Node.js, Express.js, MongoDB, Solidity, Hardhat, Ethers.js",
+    image: "/images/placeholder.webp",
+    github: "https://github.com/gauravshevkar",
+    live: "",
   },
   {
-    title: "Whatsapp Automation",
-    category: "WABA Application",
-    tools: "WhatsApp Business API, Workflow Automation, Notifications",
-    image: "/images/whatsapp.png",
-    link: "https://whatsapp.callhq.ai",
+    title: "Roxiler Store Rating System",
+    category: "Full-Stack Store Rating Application",
+    description:
+      "A full-stack application for rating stores, with role-based access for Admins, Store Owners, and Users.",
+    features: [
+      "Role-based authentication and store listings with 1–5 star ratings",
+      "Admin dashboard for managing users and stores",
+      "Owner analytics with average ratings and user feedback",
+      "JWT authentication and bcrypt password hashing",
+    ],
+    tools: "React.js, Node.js, Express.js, MySQL, Sequelize, JWT, Axios, CSS",
+    image: "/images/placeholder.webp",
+    github: "https://github.com/gauravshevkar/Roxiler_FullStack_Challenge",
+    live: "https://roxiler-frontend-elag.onrender.com/",
   },
   {
-    title: "Broki",
-    category: "Real Estate Platform for FnB Industry",
-    tools: "Property Discovery, Lead Management, Marketplace Workflows",
-    image: "/images/broki.png",
-    link: "https://broki.in",
+    title: "TDC Matchmaker",
+    category: "AI-Powered Matchmaking Dashboard",
+    description:
+      "An internal matchmaking platform for The Date Crew to manage customer profiles, find compatible matches, and create personalized introductions with Google Gemini AI.",
+    features: [
+      "Secure matchmaker authentication and customer management",
+      "Weighted rule-based matching and AI compatibility scoring",
+      "Gemini-generated introduction emails with quota fallback",
+      "Customer status tracking, meeting notes, and profile management",
+    ],
+    tools:
+      "React.js, Node.js, Express.js, MongoDB, Mongoose, Gemini 2.5 Flash, JWT, Axios, CSS",
+    image: "/images/placeholder.webp",
+    github: "https://github.com/gauravshevkar/TDC_Matchmaker",
+    live: "https://tdc-matchmaker-frontend.vercel.app/",
   },
   {
-    title: "Orrdr.com",
-    category: "Ecommerce Platform and Mobile App",
-    tools: "Ecommerce, Mobile Experience, Order Management",
-    image: "/images/orrdr.png",
-    link: "https://orrdr.com",
+    title: "Movie Library",
+    category: "Movie Discovery & Watchlist App",
+    description:
+      "A React application for discovering movies, searching by title, and managing a watchlist with movie data from the OMDb API.",
+    features: [
+      "Browse curated movie collections and search by title",
+      "Add and remove movies from a personal watchlist",
+      "Persistent watchlist stored in browser LocalStorage",
+      "Separate Home and Watchlist pages",
+    ],
+    tools:
+      "React.js, JavaScript, React Router DOM, OMDb API, CSS/Tailwind CSS, LocalStorage, React Hooks",
+    image: "/images/movie-library.png",
+    github: "https://github.com/gauravshevkar/verto-challenge-Movie-Library",
+    live: "https://verto-challenge-movie-library.vercel.app/",
+  },
+  {
+    title: "Cine Gateway",
+    category: "Semi-Dynamic Movie Portal",
+    description:
+      "A movie portal with user authentication, guest access, movie management, and dedicated admin and user dashboards.",
+    features: [
+      "Login, signup, and guest access",
+      "JSON-based movie management and upcoming-movie carousel",
+      "Separate Admin and User portals",
+      "Session handling with countdown timers",
+    ],
+    tools: "JavaScript, JSON, CSS",
+    image: "/images/cine-gateway.png",
+    github: "",
+    live: "http://cinegatewa.free.nf/",
   },
 ];
 
@@ -106,9 +158,32 @@ const Work = () => {
                         <p className="carousel-category">
                           {project.category}
                         </p>
+                        <p className="carousel-description">
+                          {project.description}
+                        </p>
+                        <div className="carousel-features">
+                          <span className="tools-label">Key Features</span>
+                          <ul>
+                            {project.features.map((feature) => (
+                              <li key={feature}>{feature}</li>
+                            ))}
+                          </ul>
+                        </div>
                         <div className="carousel-tools">
-                          <span className="tools-label">Tools & Features</span>
+                          <span className="tools-label">Tech Stack</span>
                           <p>{project.tools}</p>
+                        </div>
+                        <div className="carousel-links">
+                          {project.live && (
+                            <a href={project.live} target="_blank" rel="noreferrer">
+                              Live Demo
+                            </a>
+                          )}
+                          {project.github && (
+                            <a href={project.github} target="_blank" rel="noreferrer">
+                              GitHub
+                            </a>
+                          )}
                         </div>
                       </div>
                     </div>
@@ -116,7 +191,7 @@ const Work = () => {
                       <WorkImage
                         image={project.image}
                         alt={project.title}
-                        link={project.link}
+                        link={project.github || project.live}
                       />
                     </div>
                   </div>

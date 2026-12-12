@@ -17,6 +17,7 @@
 .contact-flex {
   display: flex;
   justify-content: space-between;
+ 
 }
 
 .contact-flex h4 {
@@ -28,6 +29,9 @@
 .contact-box {
   display: flex;
   flex-direction: column;
+  width: 400px;
+  /* align-items: center; */
+ 
 }
 
 .contact-flex p {
